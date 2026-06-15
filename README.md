@@ -3,6 +3,8 @@
 This bot notifies you when a new video is published on YouTube channels.  
 It uses [discord.js](https://discord.js.org/) for interacting with Discord and [rss-parser](https://www.npmjs.com/package/rss-parser) to read YouTube RSS feeds.
 
+➡️ Architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+
 ## Features
 
 - **Add a YouTube channel** to monitor using the `/addyoutube` command.
